@@ -1,0 +1,72 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    color: yellow;
+    background-color: #1a1a1a;
+    padding: 20px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo, .logo a {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo a:visited {
+    color: inherit;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s ease-in-out;
+}
+
+.nav-links a:hover {
+    color: orange;
+    
+}
+
+section {
+    height: 100vh;
+    padding: 50px;
+}
+
+footer {
+    color: white;
+}
+
+footer .copyright {
+    background-color: #1a1a1a;
+    padding: 20px 40px;
+}
+
+
