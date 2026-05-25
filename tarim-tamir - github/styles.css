@@ -12,12 +12,20 @@ html {
     scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/*HEADER AND NAV*/
+
 header {
     color: yellow;
     background-color: #1a1a1a;
     padding: 20px 40px;
     position: sticky;
-    top: 0;
+    top: 0px;
     z-index: 1000;
 }
 
@@ -31,11 +39,12 @@ nav {
     font-size: 24px;
     font-weight: bold;
     text-decoration: none;
-}
-
-.logo a:visited {
     color: inherit;
 }
+
+/*.logo a:visited {
+    color: inherit;
+} */
 
 .nav-links {
     display: flex;
@@ -55,10 +64,147 @@ nav {
     
 }
 
+/*GENERAL SECTION ADJUSTMENT*/
+
 section {
     height: 100vh;
     padding: 50px;
 }
+
+/*HERO SECTION*/
+
+.hero {
+    height: 100vh;
+
+    display: flex;
+    justify-content: center; /*adjusts horizontal*/
+    align-items: center; /*adjusts vertical*/
+
+    text-align: center;
+
+    padding: 0 20px;
+
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ),
+    url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854?q=80&w=2070");
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero h1 {
+    font-size: 56px;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 22px;
+    margin-bottom: 30px;
+    color: #dddddd;
+}
+
+.hero-tel-btn {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background-color: orange;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+.contact-btns {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.hero-tel-btn:hover {
+    background-color: darkorange;
+    transform: translateY(-3px);
+}
+
+.hero-whatsapp-btn {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background-color: green;
+    color: white;
+    
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.hero-whatsapp-btn:hover {
+    background-color: darkgreen;
+    transform: translateY(-3px);
+}
+
+/*SERVICES SECTION*/
+
+.services {
+    padding: 80px 40px;
+    text-align: center;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.5),
+        rgba(0, 0, 0, 0.5)
+    ), 
+    url("https://images.unsplash.com/photo-1627920769541-daa658ed6b59?q=80&w=1033&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.services h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.services-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    width: 300px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+/*FOOTER*/
 
 footer {
     color: white;
